@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FSSM — Faculté des Sciences Semlalia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <span>🎓 Université Cadi Ayyad — Marrakech</span>
+    <div>
+      <a href="#">Calendrier Académique</a>
+      <a href="#">Espace Étudiant</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">🏛️</div>
+      <div class="logo-text">
+        <strong>FSSM</strong>
+        <small>Faculté des Sciences Semlalia</small>
+      </div>
+      <nav>
+        <a href="#" class="active">Catalogue</a>
+        <a href="#filiere-section">Filières</a>
+        <a href="#all-courses">Tous les Cours</a>
+        <a href="#licences-pro">Licences Pro</a>
+        <a href="#">À Propos</a>
+      </nav>
+      <a class="header-cta" href="https://drive.google.com/drive/folders/1TPgowJf3rCxZsH8mAOYKZMBjQwlhaG0u?usp=share_link" target="_blank">
+        📁 Drive FSSM
+      </a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-badge"><span></span> Licence Fondamentale — FSSM</div>
+    <h1>Explorez notre <em>catalogue</em><br>de formations</h1>
+    <p>Accédez directement aux cours, TD et examens de chaque filière et semestre de la Faculté des Sciences Semlalia.</p>
+    <div class="search-bar">
+      <input id="searchInput" type="text" placeholder="Rechercher une filière, un semestre…" oninput="filterCards()" />
+      <button onclick="filterCards()">🔍 Rechercher</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="stat-num">6</span><span class="stat-label">Filières</span></div>
+      <div class="stat"><span class="stat-num">36</span><span class="stat-label">Semestres</span></div>
+      <div class="stat"><span class="stat-num">12 000+</span><span class="stat-label">Étudiants</span></div>
+      <div class="stat"><span class="stat-num">320+</span><span class="stat-label">Enseignants</span></div>
+    </div>
+  </section>
+
+  <div class="tabs-section">
+    <div class="tabs-inner">
+      <button class="tab-btn active" onclick="setFilter('all', this)">Toutes les filières</button>
+      <button class="tab-btn" onclick="setFilter('smp', this)">⚛️ Physique</button>
+      <button class="tab-btn" onclick="setFilter('smc', this)">🧪 Chimie</button>
+      <button class="tab-btn" onclick="setFilter('sma', this)">📐 Mathématiques</button>
+      <button class="tab-btn" onclick="setFilter('smi', this)">💻 Informatique</button>
+      <button class="tab-btn" onclick="setFilter('svi', this)">🌿 Biologie</button>
+      <button class="tab-btn" onclick="setFilter('stu', this)">🪨 Géologie</button>
+    </div>
+  </div>
+
+  <div class="section-header" id="filiere-section">
+    <h2>Licences Fondamentales</h2>
+    <small id="cardCount">6 filières disponibles</small>
+  </div>
+
+  <div class="grid" id="cardGrid">
+
+    <div class="card" data-filiere="smp">
+      <div class="card-header">
+        <div class="card-icon" style="background:#e8f5ee;">⚛️</div>
+        <div class="card-title">
+          <h3>Licence Sciences Mathématiques et Physique</h3>
+          <p>Filière SMP — Département de Physique</p>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="semester-grid">
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1ZZQUvsBH83VxsEB8GBR0Qok_gLNaCQU4?usp=share_link" target="_blank"><span class="sem-num">S1</span>SMP Semestre 1</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1aizZrRF2A7F01VY0U2Uz0hmrjwDQoSFW?usp=share_link" target="_blank"><span class="sem-num">S2</span>SMP Semestre 2</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/18AFAAWzTlbhrPwSpzsTD-mpWcTVXE17v?usp=share_link" target="_blank"><span class="sem-num">S3</span>SMP Semestre 3</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1bGEK-7qFh4NosU1qiDKSwY9hw6d0v9oh?usp=share_link" target="_blank"><span class="sem-num">S4</span>SMP Semestre 4</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1098VfPzR_TV4JS2J3bWxW1myn55LWalf?usp=sharing" target="_blank"><span class="sem-num">S5</span>SMP Semestre 5</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1OqlQIyPJdHViHVtxE9WNQMT4WoohuS7C?usp=share_link" target="_blank"><span class="sem-num">S6</span>SMP Semestre 6</a>
+        </div>
+      </div>
+      <div class="card-footer">
+        <small>6 semestres disponibles</small>
+        <a class="view-all" href="https://drive.google.com/drive/folders/1TPgowJf3rCxZsH8mAOYKZMBjQwlhaG0u?usp=share_link" target="_blank">Voir tout →</a>
+      </div>
+    </div>
+
+    <div class="card" data-filiere="smc">
+      <div class="card-header">
+        <div class="card-icon" style="background:#fef9e7;">🧪</div>
+        <div class="card-title">
+          <h3>Licence Sciences Mathématiques et Chimie</h3>
+          <p>Filière SMC — Département de Chimie</p>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="semester-grid">
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1BC6_IZkjGzevqS8lMLALpkcHpnVNK9GU?usp=share_link" target="_blank"><span class="sem-num">S1</span>SMC Semestre 1</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1sNCpx00bdNcIRIJoIzoQrcHHpT07kAAo?usp=share_link" target="_blank"><span class="sem-num">S2</span>SMC Semestre 2</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1qovE9N3UNJ4Np6mEtxjed1aZMxLpQivC?usp=share_link" target="_blank"><span class="sem-num">S3</span>SMC Semestre 3</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1nTjrUfXIP9Dbzged5BX3rypg9ldgjSFb?usp=share_link" target="_blank"><span class="sem-num">S4</span>SMC Semestre 4</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/14r9FJ6PcyBKIVNUihv84GrN3h3ceG7uS?usp=share_link" target="_blank"><span class="sem-num">S5</span>SMC Semestre 5</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1oNnmJvqP-vbUkGiJUqp3-ldoDoDMy9nJ?usp=share_link" target="_blank"><span class="sem-num">S6</span>SMC Semestre 6</a>
+        </div>
+      </div>
+      <div class="card-footer">
+        <small>6 semestres disponibles</small>
+        <a class="view-all" href="https://drive.google.com/drive/folders/1TPgowJf3rCxZsH8mAOYKZMBjQwlhaG0u?usp=share_link" target="_blank">Voir tout →</a>
+      </div>
+    </div>
+
+    <div class="card" data-filiere="sma">
+      <div class="card-header">
+        <div class="card-icon" style="background:#eff6ff;">📐</div>
+        <div class="card-title">
+          <h3>Licence Sciences Mathématiques et Applications</h3>
+          <p>Filière SMA — Département de Mathématiques</p>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="semester-grid">
+          <a class="sem-link" href="https://drive.google.com/drive/folders/19YTSUft1N1QXDnaOjt1dyODjrUwWogqp?usp=share_link" target="_blank"><span class="sem-num">S1</span>SMA Semestre 1</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1FFYq7F7pEoP6wO4UD4qjCoo__Ek_oGVB?usp=share_link" target="_blank"><span class="sem-num">S2</span>SMA Semestre 2</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1RBVb48BPESmaDE0dy_gzMyqFNYZrFHh9?usp=share_link" target="_blank"><span class="sem-num">S3</span>SMA Semestre 3</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1qFuQ0wob5OJYpokK2nQssuhC29g13Ybn?usp=share_link" target="_blank"><span class="sem-num">S4</span>SMA Semestre 4</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1wDm_MG3HcQygGsSLa4SismbmX0YYkrM3?usp=share_link" target="_blank"><span class="sem-num">S5</span>SMA Semestre 5</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1nflF7f6f_ZdadeZBlQwY5imcrpGUq-14?usp=share_link" target="_blank"><span class="sem-num">S6</span>SMA Semestre 6</a>
+        </div>
+      </div>
+      <div class="card-footer">
+        <small>6 semestres disponibles</small>
+        <a class="view-all" href="https://drive.google.com/drive/folders/1TPgowJf3rCxZsH8mAOYKZMBjQwlhaG0u?usp=share_link" target="_blank">Voir tout →</a>
+      </div>
+    </div>
+
+    <div class="card" data-filiere="smi">
+      <div class="card-header">
+        <div class="card-icon" style="background:#f0f4ff;">💻</div>
+        <div class="card-title">
+          <h3>Licence Sciences Mathématiques et Informatique</h3>
+          <p>Filière SMI — Département Informatique</p>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="semester-grid">
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1eSjQ2P_uigvu8Yp3vcG1FEf8BEkKfRdO?usp=drive_link" target="_blank"><span class="sem-num">S1</span>SMI Semestre 1</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1jZIkcX9U7BWaSU-_bABbCfXf2zugRFMD?usp=drive_link" target="_blank"><span class="sem-num">S2</span>SMI Semestre 2</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1F3f3Y6oAAjKTrwuIshkjNHwuV4w_LcZ3?usp=drive_link" target="_blank"><span class="sem-num">S3</span>SMI Semestre 3</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1vqZ8ifq0scUVk605BHEvheN9IbVbL8LZ?usp=drive_link" target="_blank"><span class="sem-num">S4</span>SMI Semestre 4</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1eMhyQlNsx6CWfrfKIh7xbCKbTzVWgGkS?usp=drive_link" target="_blank"><span class="sem-num">S5</span>SMI Semestre 5</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1bYXlWSIXTNjmZzcGk6izdAs0o1TeKLKO?usp=drive_link" target="_blank"><span class="sem-num">S6</span>SMI Semestre 6</a>
+        </div>
+      </div>
+      <div class="card-footer">
+        <small>6 semestres disponibles</small>
+        <a class="view-all" href="https://drive.google.com/drive/folders/1TPgowJf3rCxZsH8mAOYKZMBjQwlhaG0u?usp=share_link" target="_blank">Voir tout →</a>
+      </div>
+    </div>
+
+    <div class="card" data-filiere="svi">
+      <div class="card-header">
+        <div class="card-icon" style="background:#f0fdf4;">🌿</div>
+        <div class="card-title">
+          <h3>Licence Sciences de la Vie</h3>
+          <p>Filière SVI — Département de Biologie</p>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="semester-grid">
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1s1woXKB4uPW4xsJxKA-THiunAmSe19Qz?usp=drive_link" target="_blank"><span class="sem-num">S1</span>SVI Semestre 1</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1moWiPQIflR3ctzBU585scvhgxDLKfRPD?usp=drive_link" target="_blank"><span class="sem-num">S2</span>SVI Semestre 2</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1OZcsnF7D3t7vAXNTt2ArIWDsspRV_paZ?usp=drive_link" target="_blank"><span class="sem-num">S3</span>SVI Semestre 3</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1EmDGOYgJp6Q5zDwxwDgRvNgtpg0YZdFy?usp=drive_link" target="_blank"><span class="sem-num">S4</span>SVI Semestre 4</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1FydexZuuhrdFtJVG-qwVSWrw4GgqRDUi?usp=drive_link" target="_blank"><span class="sem-num">S5</span>SVI Semestre 5</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1YUUdv2TV0S2yR9-cU3k4Jg9LobB3-nZm?usp=drive_link" target="_blank"><span class="sem-num">S6</span>SVI Semestre 6</a>
+        </div>
+      </div>
+      <div class="card-footer">
+        <small>6 semestres disponibles</small>
+        <a class="view-all" href="https://drive.google.com/drive/folders/1TPgowJf3rCxZsH8mAOYKZMBjQwlhaG0u?usp=share_link" target="_blank">Voir tout →</a>
+      </div>
+    </div>
+
+    <div class="card" data-filiere="stu">
+      <div class="card-header">
+        <div class="card-icon" style="background:#fdf6ec;">🪨</div>
+        <div class="card-title">
+          <h3>Licence Sciences de la Terre et de l'Univers</h3>
+          <p>Filière STU — Département de Géologie</p>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="semester-grid">
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1Zr9ul3Bit7LO54mGRrTX-eE0VjH8TSOD?usp=drive_link" target="_blank"><span class="sem-num">S1</span>STU Semestre 1</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1Za01jlYH2qeEN_z9fwcCKNkBP6pk7nO3?usp=drive_link" target="_blank"><span class="sem-num">S2</span>STU Semestre 2</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1fLfov_dU8FjpEGeOexEjBc6Yg4k2q7hM?usp=drive_link" target="_blank"><span class="sem-num">S3</span>STU Semestre 3</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1eoHnocXAH2Js33ARZlmFB-Y0fsB88VLx?usp=drive_link" target="_blank"><span class="sem-num">S4</span>STU Semestre 4</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1qTMzb53QtYRFKCkP6igHmb7LAixEwAb8?usp=drive_link" target="_blank"><span class="sem-num">S5</span>STU Semestre 5</a>
+          <a class="sem-link" href="https://drive.google.com/drive/folders/1Piy145AdxHqDdKFP0KHQlX80ExvLpjmM?usp=drive_link" target="_blank"><span class="sem-num">S6</span>STU Semestre 6</a>
+        </div>
+      </div>
+      <div class="card-footer">
+        <small>6 semestres disponibles</small>
+        <a class="view-all" href="https://drive.google.com/drive/folders/1TPgowJf3rCxZsH8mAOYKZMBjQwlhaG0u?usp=share_link" target="_blank">Voir tout →</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ALL COURSES BANNER -->
+  <div class="all-courses-banner" id="all-courses">
+    <div class="all-courses-inner">
+      <div>
+        <h3>📚 Tous les cours de la FSSM</h3>
+        <p>Accédez à l'ensemble des ressources pédagogiques en un seul endroit.</p>
+      </div>
+      <a class="all-courses-btn" href="https://drive.google.com/drive/folders/1tYV_40Y0Itr5hRKqrrO2oP4MiV_NyFW4?usp=drive_link" target="_blank">
+        Accéder au Drive complet →
+      </a>
+    </div>
+  </div>
+
+  <!-- LICENCES PROFESSIONNELLES -->
+  <div class="section-header" id="licences-pro">
+    <h2>Licences Professionnelles</h2>
+    <small>4 filières disponibles</small>
+  </div>
+
+  <div class="pro-grid">
+    <a class="pro-card" href="https://drive.google.com/drive/folders/14rEk6IU-fh89lRb1OgqZUaN6m7zT6rcX?usp=share_link" target="_blank">
+      <span class="pro-icon">💻</span>
+      <div><strong>INFO</strong><small>Informatique</small></div>
+      <span class="pro-arrow">→</span>
+    </a>
+    <a class="pro-card" href="https://drive.google.com/drive/folders/1WxPc-JZUorOyokQDdlzKsEqH5cwprAxk?usp=share_link" target="_blank">
+      <span class="pro-icon">📐</span>
+      <div><strong>MIP</strong><small>Maths – Informatique – Physique</small></div>
+      <span class="pro-arrow">→</span>
+    </a>
+    <a class="pro-card" href="https://drive.google.com/drive/folders/1NPdGe5EBxfx1MGkadEMEqkizXY_3xS_8?usp=share_link" target="_blank">
+      <span class="pro-icon">⚗️</span>
+      <div><strong>PC</strong><small>Physique – Chimie</small></div>
+      <span class="pro-arrow">→</span>
+    </a>
+    <a class="pro-card" href="https://drive.google.com/drive/folders/1jsVMeyXHVhk7osAorzzkmo3cI_7noZgd?usp=share_link" target="_blank">
+      <span class="pro-icon">🌿</span>
+      <div><strong>BCG</strong><small>Biologie – Chimie – Géologie</small></div>
+      <span class="pro-arrow">→</span>
+    </a>
+  </div>
+
+  <!-- CATEGORY BAR -->
+  <div class="cat-bar">
+    <div class="cat-bar-inner">
+      <span class="cat-bar-label">Accès rapide</span>
+      <a class="cat-link" href="https://drive.google.com/drive/folders/1TPgowJf3rCxZsH8mAOYKZMBjQwlhaG0u?usp=share_link" target="_blank">📁 Licence Fondamentale</a>
+      <a class="cat-link" href="https://drive.google.com/drive/folders/1tYV_40Y0Itr5hRKqrrO2oP4MiV_NyFW4?usp=drive_link" target="_blank">📚 Tous les Cours</a>
+      <a class="cat-link" href="https://drive.google.com/drive/folders/14rEk6IU-fh89lRb1OgqZUaN6m7zT6rcX?usp=share_link" target="_blank">💻 INFO</a>
+      <a class="cat-link" href="https://drive.google.com/drive/folders/1WxPc-JZUorOyokQDdlzKsEqH5cwprAxk?usp=share_link" target="_blank">📐 MIP</a>
+      <a class="cat-link" href="https://drive.google.com/drive/folders/1NPdGe5EBxfx1MGkadEMEqkizXY_3xS_8?usp=share_link" target="_blank">⚗️ PC</a>
+      <a class="cat-link" href="https://drive.google.com/drive/folders/1jsVMeyXHVhk7osAorzzkmo3cI_7noZgd?usp=share_link" target="_blank">🌿 BCG</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>FSSM — Faculté des Sciences Semlalia</strong>
+        <p>Avenue Prince My Abdellah, BP 2390, Marrakech 40000, Maroc. Membre de l'Université Cadi Ayyad.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Licences Fond.</h4>
+        <a href="https://drive.google.com/drive/folders/1ZZQUvsBH83VxsEB8GBR0Qok_gLNaCQU4?usp=share_link" target="_blank">SMP — Physique</a>
+        <a href="https://drive.google.com/drive/folders/1BC6_IZkjGzevqS8lMLALpkcHpnVNK9GU?usp=share_link" target="_blank">SMC — Chimie</a>
+        <a href="https://drive.google.com/drive/folders/19YTSUft1N1QXDnaOjt1dyODjrUwWogqp?usp=share_link" target="_blank">SMA — Maths</a>
+        <a href="https://drive.google.com/drive/folders/1eSjQ2P_uigvu8Yp3vcG1FEf8BEkKfRdO?usp=drive_link" target="_blank">SMI — Informatique</a>
+        <a href="https://drive.google.com/drive/folders/1s1woXKB4uPW4xsJxKA-THiunAmSe19Qz?usp=drive_link" target="_blank">SVI — Biologie</a>
+        <a href="https://drive.google.com/drive/folders/1Zr9ul3Bit7LO54mGRrTX-eE0VjH8TSOD?usp=drive_link" target="_blank">STU — Géologie</a>
+      </div>
+      <div class="footer-col">
+        <h4>Licences Pro</h4>
+        <a href="https://drive.google.com/drive/folders/14rEk6IU-fh89lRb1OgqZUaN6m7zT6rcX?usp=share_link" target="_blank">INFO</a>
+        <a href="https://drive.google.com/drive/folders/1WxPc-JZUorOyokQDdlzKsEqH5cwprAxk?usp=share_link" target="_blank">MIP</a>
+        <a href="https://drive.google.com/drive/folders/1NPdGe5EBxfx1MGkadEMEqkizXY_3xS_8?usp=share_link" target="_blank">PC</a>
+        <a href="https://drive.google.com/drive/folders/1jsVMeyXHVhk7osAorzzkmo3cI_7noZgd?usp=share_link" target="_blank">BCG</a>
+      </div>
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <a href="https://drive.google.com/drive/folders/1tYV_40Y0Itr5hRKqrrO2oP4MiV_NyFW4?usp=drive_link" target="_blank">Tous les Cours</a>
+        <a href="https://drive.google.com/drive/folders/1TPgowJf3rCxZsH8mAOYKZMBjQwlhaG0u?usp=share_link" target="_blank">Licence Fondamentale</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 FSSM — Faculté des Sciences Semlalia, Marrakech</span>
+      <span>Conçu pour les étudiants · <a href="#">Mentions légales</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
